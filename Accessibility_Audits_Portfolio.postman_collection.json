@@ -1,0 +1,38 @@
+{
+	"info": {
+		"name": "Accessibility Audits (Portfolio Safe)",
+		"description": "Portfolio-safe Postman collection for JIRA automation via Flask API.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Upload CSV to JIRA (Portfolio Safe)",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "<your-csv-file-path>"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:5000/upload-csv",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "5000",
+					"path": ["upload-csv"]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "noauth"
+	},
+	"event": []
+}
