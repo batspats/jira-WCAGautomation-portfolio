@@ -41,3 +41,5 @@ Replace the following placeholders with your actual JIRA custom field IDs:
 
 ## License
 This project is provided for portfolio and educational purposes. Please update credentials and field IDs before using in production.
+![Jira_Automation](https://github.com/user-attachments/assets/8a92ba14-b144-43c4-b706-af9e2179794b)
+
